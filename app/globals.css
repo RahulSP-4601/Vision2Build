@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --showcase-white: #ffffff;
+  --showcase-ink: #121417;
+  --showcase-dark: #252c2a;
+  --showcase-dark-soft: #2f3835;
+  --showcase-text: #666d73;
+  --showcase-green: #26dbac;
+  --showcase-blue: #6c59ff;
+  --showcase-grad: linear-gradient(90deg, #2cdebd 0%, #6aa7f5 50%, #6d3dff 100%);
+  --showcase-grad-2: linear-gradient(135deg, #5b53f5 0%, #44a9ef 45%, #29ddb0 100%);
+  --showcase-shell: min(1800px, calc(100vw - 96px));
+  --showcase-card: #f7f8ff;
+  --showcase-shadow: 0 36px 120px rgba(19, 31, 37, 0.16);
+}
+
+@theme inline {
+  --color-background: var(--showcase-white);
+  --color-foreground: var(--showcase-ink);
+  --font-sans: var(--font-ubuntu);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fdfdff;
+  color: var(--showcase-ink);
+  font-family: var(--font-ubuntu), sans-serif;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
